@@ -1,0 +1,5 @@
+body {
+    zoom: 0.80; /* Adjust this number down further if you want it more zoomed out */
+    -moz-transform: scale(0.100);
+    -moz-transform-origin: 0 0;
+}
