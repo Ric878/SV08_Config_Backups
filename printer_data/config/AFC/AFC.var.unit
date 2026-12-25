@@ -27,13 +27,13 @@
             "multi_color_hexes": [],
             "color_mode": "",
             "filament_id": "",
-            "weight": 669.1519371889913,
+            "weight": 669.077204012103,
             "extruder_temp": 225,
             "bed_temp": 80,
             "runout_lane": null,
             "filament_status": "In Tool",
             "filament_status_led": "#0000ff",
-            "status": "None",
+            "status": "Tooled",
             "dist_hub": 60,
             "td1_data": {}
         },
@@ -70,7 +70,7 @@
             "runout_lane": null,
             "filament_status": "In Tool",
             "filament_status_led": "#0000ff",
-            "status": "None",
+            "status": "Tooled",
             "dist_hub": 60,
             "td1_data": {}
         },
@@ -107,7 +107,7 @@
             "runout_lane": null,
             "filament_status": "In Tool",
             "filament_status_led": "#0000ff",
-            "status": "None",
+            "status": "Tooled",
             "dist_hub": 60,
             "td1_data": {}
         },
@@ -144,7 +144,7 @@
             "runout_lane": null,
             "filament_status": "In Tool",
             "filament_status_led": "#0000ff",
-            "status": "None",
+            "status": "Tooled",
             "dist_hub": 60,
             "td1_data": {}
         },
@@ -181,7 +181,7 @@
             "runout_lane": null,
             "filament_status": "In Tool",
             "filament_status_led": "#0000ff",
-            "status": "None",
+            "status": "Tooled",
             "dist_hub": 60,
             "td1_data": {}
         }
