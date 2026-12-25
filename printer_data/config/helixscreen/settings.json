@@ -114,18 +114,6 @@
         "window": 1
       },
       {
-        "heating": 93,
-        "phases": {
-          "HOMING": 21,
-          "QGL": 60
-        },
-        "skipped": [],
-        "temp_bucket": 2,
-        "timestamp": 1798228930,
-        "total": 262,
-        "window": 1
-      },
-      {
         "heating": 15,
         "phases": {
           "HOMING": 22,
@@ -228,13 +216,25 @@
         "timestamp": 1798236910,
         "total": 274,
         "window": 1
+      },
+      {
+        "heating": 98,
+        "phases": {
+          "HOMING": 22,
+          "PURGING": 1,
+          "QGL": 60
+        },
+        "temp_bucket": 2,
+        "timestamp": 1798237950,
+        "total": 260,
+        "window": 1
       }
     ]
   },
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"sc_chip-v1_PETG_0.2_6m48s.gcode\",\"job_id\":\"000478\",\"object_height\":0.25,\"start_time\":1798236636.0422294}",
+        "last_occupied": "{\"filename\":\"sc_chip-v1_PETG_0.2_6m48s.gcode\",\"job_id\":\"000479\",\"object_height\":0.25,\"start_time\":1798237690.0996368}",
         "outlines": "{\"filename\":\"sc_chip-v1_PETG_0.2_6m48s.gcode\",\"objects\":[[[112.5,113.5],[237.5,113.5],[237.5,236.5],[112.5,236.5],[112.5,113.5]]]}"
       },
       "default_macros": {
@@ -515,20 +515,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 62.79249999974034
+            "used_h": 62.91416666640586
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 62.79249999974034
+            "used_h": 62.91416666640586
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 62.79249999974034
+            "used_h": 62.91416666640586
           }
         },
-        "total_h": 62.79249999974034
+        "total_h": 62.91416666640586
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
@@ -651,10 +651,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.345880389213562
+        "heat_rate": 0.33030471205711365
       },
       "heater_bed": {
-        "heat_rate": 3.8803420066833496
+        "heat_rate": 3.8571279048919678
       }
     }
   },
