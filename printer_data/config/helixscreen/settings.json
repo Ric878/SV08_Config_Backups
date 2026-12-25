@@ -234,7 +234,7 @@
   "printers": {
     "default": {
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"sc_chip-v1_PETG_0.2_6m48s.gcode\",\"job_id\":\"000477\",\"object_height\":0.25,\"start_time\":1798235964.9367068}",
+        "last_occupied": "{\"filename\":\"sc_chip-v1_PETG_0.2_6m48s.gcode\",\"job_id\":\"000478\",\"object_height\":0.25,\"start_time\":1798236636.0422294}",
         "outlines": "{\"filename\":\"sc_chip-v1_PETG_0.2_6m48s.gcode\",\"objects\":[[[112.5,113.5],[237.5,113.5],[237.5,236.5],[112.5,236.5],[112.5,113.5]]]}"
       },
       "default_macros": {
@@ -515,20 +515,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 62.67055555529705
+            "used_h": 62.79249999974034
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 62.67055555529705
+            "used_h": 62.79249999974034
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 62.67055555529705
+            "used_h": 62.79249999974034
           }
         },
-        "total_h": 62.67055555529705
+        "total_h": 62.79249999974034
       },
       "moonraker_api_key": false,
       "moonraker_host": "127.0.0.1",
