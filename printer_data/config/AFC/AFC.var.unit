@@ -187,7 +187,7 @@
         }
     },
     "system": {
-        "current_load": "extruder1",
+        "current_load": "extruder0",
         "num_units": 1,
         "num_lanes": 5,
         "num_extruders": 5,
