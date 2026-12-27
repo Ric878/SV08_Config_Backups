@@ -639,7 +639,7 @@
       "type_mismatch_shown_for_detected": "Voron 2.4",
       "wizard_completed": true,
       "z_offset": {
-        "step_index": 2
+        "step_index": 0
       }
     },
     "show_printer_switcher": false
